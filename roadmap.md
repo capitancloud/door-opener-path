@@ -35,4 +35,4 @@
 - [x] Articolo 26 "AWS o Azure" pubblicato
 - [x] Articolo 27 "Amazon EC2" pubblicato
 - [x] Articolo 29 "Cloud engineer cosa fa" pubblicato
-- [x] Articolo 30 "Lavori per cambiare vita" pubblicato- [ ] Trustpilot 5 stelle: striscia sotto hero, sezione vicino SocialProof, richiamo prezzo
+- [x] Articolo 30 "Lavori per cambiare vita" pubblicato- [x] Trustpilot 5 stelle: striscia sotto hero, sezione vicino SocialProof, richiamo prezzo

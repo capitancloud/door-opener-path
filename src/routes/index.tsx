@@ -1,3 +1,4 @@
+import { TrustpilotStrip, TrustpilotSection, TrustpilotBadge } from "@/components/Trustpilot";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { CookieBanner } from "@/components/CookieBanner";
 import eugenioPhoto from "@/assets/eugenio-fontana.png";
@@ -87,6 +88,7 @@ function VslPage() {
     <main className="bg-white text-brand-ink font-sans overflow-x-hidden">
       <Nav />
       <Hero />
+      <TrustpilotStrip />
       <QuizBanner />
       <AttentionBlock />
       <InterestOpening />
@@ -94,6 +96,7 @@ function VslPage() {
       <Comparison />
       <Objections />
       <SocialProof />
+      <TrustpilotSection />
       <Reveal />
       <PathOverview />
       <Curriculum />
@@ -1497,6 +1500,7 @@ function PricingCTA() {
               <Wallet className="h-4 w-4" />
               Oppure in 3 comode rate da 99€/mese
             </p>
+            <div><TrustpilotBadge /></div>
             <p className="mt-4 text-sm font-semibold text-brand-orange">
               Prezzo di lancio riservato ai primi iscritti — poi torna a {FULL_PRICE}.
             </p>
