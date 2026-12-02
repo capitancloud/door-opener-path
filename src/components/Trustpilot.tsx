@@ -1,7 +1,6 @@
 import { Star, ExternalLink, ShieldCheck } from "lucide-react";
 
 export const TRUSTPILOT_URL = "https://it.trustpilot.com/review/capitancloud.it";
-const REVIEWS = 11;
 
 const TP_GREEN = "bg-[oklch(0.68_0.17_160)]";
 
@@ -29,8 +28,7 @@ export function TrustpilotStrip() {
         <span className="font-display text-lg font-extrabold">Eccellente</span>
         <TpStars size="h-4 w-4" />
         <span className="text-sm sm:text-base">
-          <strong>{REVIEWS} recensioni su {REVIEWS} a 5 stelle</strong> su{" "}
-          <strong>Trustpilot</strong>
+          <strong>Recensioni a 5 stelle</strong> su <strong>Trustpilot</strong>
         </span>
       </div>
     </a>
@@ -48,24 +46,12 @@ export function TrustpilotSection() {
           <TpStars size="h-8 w-8 sm:h-10 sm:w-10" />
         </div>
         <h2 className="mt-6 font-display text-3xl font-extrabold sm:text-5xl">
-          {REVIEWS} recensioni. <span className="text-brand-blue">Tutte a 5 stelle.</span>
+          Su Trustpilot <span className="text-brand-blue">siamo a 5 stelle.</span>
         </h2>
         <p className="mx-auto mt-5 max-w-2xl text-lg text-brand-ink/75">
           Su Trustpilot le recensioni le scrivono le persone, liberamente. Non si possono
           comprare né nascondere. Nessuno ha dato meno di 5 stelle: e non è poco.
         </p>
-        <div className="mt-8 grid gap-4 sm:grid-cols-3">
-          {[
-            ["5/5", "il voto di ogni recensione"],
-            [String(REVIEWS), "studenti che hanno recensito"],
-            ["0", "recensioni sotto le 5 stelle"],
-          ].map(([n, l]) => (
-            <div key={l} className="rounded-2xl bg-white p-5 shadow-sm">
-              <p className="font-display text-4xl font-extrabold text-brand-blue">{n}</p>
-              <p className="mt-1 text-sm text-brand-ink/70">{l}</p>
-            </div>
-          ))}
-        </div>
         <a
           href={TRUSTPILOT_URL}
           target="_blank"
@@ -90,7 +76,7 @@ export function TrustpilotBadge() {
       <ShieldCheck className="h-4 w-4 text-brand-blue" />
       <TpStars size="h-3.5 w-3.5" />
       <span>
-        <strong>{REVIEWS} recensioni a 5 stelle</strong> su Trustpilot
+        <strong>Recensioni a 5 stelle</strong> su Trustpilot
       </span>
     </a>
   );
